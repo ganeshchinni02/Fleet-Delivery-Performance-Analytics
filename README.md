@@ -246,7 +246,4 @@ The solution demonstrates how data engineering can help organizations monitor de
 ---
 
 **Project Domain:** Logistics & Supply Chain Analytics
-
-**Project Level:** Intermediate
-
 **Developed Using:** Databricks | PySpark | Delta Lake | SQL | Python
